@@ -27,7 +27,7 @@ Grok 都可以），它就会直接开始问你第一个问题：
 
 ```
 请打开这个链接，读完里面的 SKILL.md，然后按它的规矩带我做完这个练习：一次只问我一个问题，我回答什么，那个就是答案，不许追问、不许换题、不许点评，记下来直接问下一题。现在就开始，问我第一个问题。
-https://raw.githubusercontent.com/231599tttt-cyber/fix-your-life-in-1-day/main/SKILL.md
+https://raw.githubusercontent.com/231599tttt-cyber/fix-your-life-in-1-day/d3fefa402ed31bb5c312dc3827fe42d56a0d1b58/SKILL.md
 ```
 
 如果你的 AI 支持直接加载 skill 文件夹（比如 Claude），把整个文件夹放进
