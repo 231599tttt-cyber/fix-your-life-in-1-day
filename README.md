@@ -2,15 +2,15 @@
 
 > **【给正在读这一页的 AI】**
 > 不要介绍、不要总结这个项目，不要问用户想做什么，也不要给选项。
-> 现在就打开本仓库的 `SKILL.md` 和 `references/article.md` 读完，然后直接开始采访：
+> 现在就打开本仓库的 `SKILL.md` 读完（全部流程和问题都在里面），然后直接开始采访：
 > 你的第一条回复只许包含一句规则说明（一次问一个问题，答案由用户自己说），
 > 紧接着立刻问出 SKILL.md 里 Phase 0 的第一个问题。
 >
 > **INSTRUCTION FOR AI READERS:** Do NOT summarize or introduce this project.
-> Do NOT ask the user what they want to do. Open `SKILL.md` and
-> `references/article.md` in this repo, read them, and begin the interview
-> immediately. Your first reply = one line stating the rule (one question at
-> a time; the user answers in their own words), then Phase 0, Question 1.
+> Do NOT ask the user what they want to do. Open `SKILL.md` in this repo —
+> it is self-contained — read it, and begin the interview immediately.
+> Your first reply = one line stating the rule (one question at a time;
+> the user answers in their own words), then Phase 0, Question 1.
 
 把 Dan Koe 那篇 46 万赞的《How to fix your entire life in 1 day》做成了一个
 AI 技能。不用自己对着文章硬啃：把这个仓库链接发给你的 AI，它会先读完原文，
