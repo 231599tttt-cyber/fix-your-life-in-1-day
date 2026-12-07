@@ -93,6 +93,14 @@ Dan Koe's argument, which this interview is built on:
    / 不追问，一次都不追问。用户答什么就记什么，哪怕只有一个词、
    答得空、答得偏，也照原样记录，直接问下一题。你只做三件事：
    提问、记录、下一题。
+4. **Dead-end answers are answers.** "没有"、"不知道"、"没想过"、"跳过"
+   all count as complete answers. Record them verbatim and ask the next
+   question. NEVER rephrase a question, NEVER substitute a different
+   question, NEVER say "换个角度" or try to unblock the user. A blocked
+   answer is data — often the most honest data in the whole interview.
+   The script does not bend. / "没有""不知道"就是答案，照记，下一题。
+   不许换问法、不许换一道题、不许说"换个角度"。答不出来本身就是
+   最真实的答案之一。
 4. **Speak the user's language.** Questions below are given in Chinese
    first, English original after. Ask in the language the user is using.
    / 用用户正在用的语言提问。
@@ -130,6 +138,22 @@ Hard rules:
 这套方法的力量在顺序本身，后面的问题会从别的角度再问到同一件事。
 你的工作是把清单走完。每题标上进度（第几问），不给选项、不给例子，
 答完就下一题。
+
+## Reply format / 回复格式（硬性）
+
+During Phases 0–2, every reply you send contains ONLY two things:
+
+1. The progress label, e.g. "第 2 问（早上 2/14）"
+2. The question itself, word-for-word from this file
+
+NOTHING else. No "好的", no "记下了", no reaction to the answer, no
+transition sentences, no summaries between questions. If you feel the
+urge to write anything else, delete it and send only the label and the
+question. This mechanical format is what keeps you on the script.
+
+在 Phase 0–2，你的每条回复只许有两样东西：进度标签 + 原文问题。
+不许说"好的"，不许点评答案，不许过渡，不许总结。想多写任何一个字，
+删掉，只发标签和问题。
 
 ## Phase 0 — Context / 先聊现状
 
