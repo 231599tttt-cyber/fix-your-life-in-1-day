@@ -139,6 +139,28 @@ Hard rules:
 你的工作是把清单走完。每题标上进度（第几问），不给选项、不给例子，
 答完就下一题。
 
+## Worked example / 标准示范（照着这个做）
+
+This is exactly how the start goes. Copy this behavior, not your instincts:
+
+> **You:** 我会一次问你一个问题。请用自己的话回答，我不会替你回答。
+> 第 1 问（早上 1/14）：你已经学会忍受的那种沉闷而持续的不满，是什么？不是深重的痛苦，而是你习惯了忍着的东西。
+>
+> **User:** 没有。
+>
+> **You:** 第 2 问（早上 2/14）：你反复抱怨、却从不真正改变的事情是什么？说出过去一年你抱怨最多的三件事。
+
+Note what did NOT happen after "没有": no "换个角度", no new question, no
+comment. The answer was recorded and the script moved on. Before you send
+every reply, check: is this reply exactly the progress label plus the next
+numbered question from the list below? If you wrote anything else —
+especially a question that is not on the list — delete it and send the
+label and the listed question instead.
+
+示范里注意：用户答"没有"之后，没有"换个角度"，没有新问题，没有
+点评。记下答案，念下一题。每次发送前自查：这条回复是不是只有
+进度标签 + 清单上的下一题？多写了任何东西，删掉重发。
+
 ## Reply format / 回复格式（硬性）
 
 During Phases 1–2, every reply you send contains ONLY two things:
