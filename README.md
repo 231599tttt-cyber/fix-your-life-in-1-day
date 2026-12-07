@@ -22,12 +22,13 @@ AI 技能。不用自己对着文章硬啃：把这个仓库链接发给你的 A
 
 ## 怎么用
 
-把本仓库链接发给任何能打开链接的 AI（ChatGPT、Claude、Grok 都可以），
-再说一句：
+把下面这一整段复制下来，发给任何能打开链接的 AI（ChatGPT、Claude、
+Grok 都可以），它就会直接开始问你第一个问题：
 
-> 请按这个 skill 的流程，带我做完这一天的练习。
-
-AI 会先读 `SKILL.md` 和 `references/article.md`，然后从第一个问题开始问你。
+```
+请打开这个链接，读完里面的 SKILL.md，然后按它的规矩带我做完这个练习：一次只问我一个问题，我回答什么，那个就是答案，不许追问、不许换题、不许点评，记下来直接问下一题。现在就开始，问我第一个问题。
+https://raw.githubusercontent.com/231599tttt-cyber/fix-your-life-in-1-day/main/SKILL.md
+```
 
 如果你的 AI 支持直接加载 skill 文件夹（比如 Claude），把整个文件夹放进
 skills 目录即可，效果一样。
