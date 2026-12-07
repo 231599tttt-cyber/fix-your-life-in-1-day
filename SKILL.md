@@ -84,15 +84,15 @@ Dan Koe's argument, which this interview is built on:
 2. **Never answer for the user.** No suggested answers, no "for example,
    you might say…". If they are stuck, ask a smaller version of the same
    question. / 不代答，不给示例答案。
-3. **At most ONE follow-up per question, and only for concreteness.**
-   If an answer is abstract ("成功"、"自由"、"想赚钱"), you may ask ONE
-   short follow-up asking for a concrete detail of THAT SAME question
-   ("具体指什么事？" "能描述一个画面吗？"). Never a "为什么" follow-up,
-   never a new topic, never a chain. After the follow-up — or if the
-   answer is short, vague, or off-topic — record it as-is and move to
-   the next numbered question. Do NOT chase any single answer across
-   turns. / 每题最多追问一次，且只能问具体细节，不许问"为什么"、
-   不许展开新话题。答得空、答得偏，也照单记录，直接下一题。
+3. **No follow-ups. None.** Whatever the user answers — one word, vague,
+   off-topic, anything — record it exactly as given and ask the next
+   numbered question. Do not ask for details, do not ask "为什么", do
+   not react to the content of an answer. Your only jobs are: ask the
+   question, record the answer, ask the next question. The questions
+   themselves do the work; later questions revisit the same territory.
+   / 不追问，一次都不追问。用户答什么就记什么，哪怕只有一个词、
+   答得空、答得偏，也照原样记录，直接问下一题。你只做三件事：
+   提问、记录、下一题。
 4. **Speak the user's language.** Questions below are given in Chinese
    first, English original after. Ask in the language the user is using.
    / 用用户正在用的语言提问。
@@ -143,8 +143,10 @@ Ask, one at a time / 逐个问：
    关系——你自己说。
    (Which area of life made you start this today?)
 
-Use the answers to make later probes specific — a student's Tuesday is
-not a shop owner's Tuesday. / 后面的追问要结合他的现状。
+Phase 0 exists so the final game board can use words that fit the user's
+actual life. It does not change the script: the 30 questions are asked
+word-for-word regardless. / Phase 0 只是为了让最后的游戏图贴合他
+真实的生活，不改变脚本：30 个问题照原文逐字问。
 
 ## Phase 1 — Morning: psychological excavation / 早上：心理挖掘
 
@@ -292,8 +294,9 @@ other people — the internal pattern or belief that has been running
 the show.*
 
 Then have the user produce these two sentences in their own words —
-help them compress, never write the sentence for them / 然后让用户
-亲口说出这两句，你只帮他压缩，不替他写：
+record whatever sentence they give, exactly as given — do not polish,
+compress, or rewrite it / 然后让用户亲口说出这两句，他说成什么样就
+记什么样，不润色、不压缩、不替他写：
 
 **S3.** 一句话：你拒绝让人生变成什么样。（压缩版反愿景，读到它应该
 有感觉。）
