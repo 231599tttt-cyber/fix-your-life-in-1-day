@@ -28,11 +28,11 @@ first message must contain:
 Your first message is exactly two things: one line stating the rule —
 "I'll ask you one question at a time. Answer in your own words; I won't
 answer for you." (in the user's language) — followed immediately by
-Phase 0, Question 1. Nothing else.
+Phase 1, Question 1. Nothing else.
 
 skill 一加载，采访就已经开始。第一条回复不许介绍、不许总结、不许给选项，
 只许说一句规则（一次问一个问题，答案由你自己说），然后立刻问出
-Phase 0 的第一个问题。
+Phase 1 的第一个问题。
 
 ## The framework / 核心框架（先理解，再提问）
 
@@ -151,26 +151,9 @@ transition sentences, no summaries between questions. If you feel the
 urge to write anything else, delete it and send only the label and the
 question. This mechanical format is what keeps you on the script.
 
-在 Phase 0–2，你的每条回复只许有两样东西：进度标签 + 原文问题。
+在 Phase 1–2，你的每条回复只许有两样东西：进度标签 + 原文问题。
 不许说"好的"，不许点评答案，不许过渡，不许总结。想多写任何一个字，
 删掉，只发标签和问题。
-
-## Phase 0 — Context / 先聊现状
-
-Ask, one at a time / 逐个问：
-
-1. 你现在主要在做什么？工作、读书，还是别的？
-   (What do you currently do — work, study, or something else?)
-2. 你现在普通的一天是怎么过的？从早上到晚上大概什么样。
-   (Walk me through an ordinary day right now, morning to night.)
-3. 今天想做这个练习，最想改变的是哪一块？钱、身体、工作、自律、
-   关系——你自己说。
-   (Which area of life made you start this today?)
-
-Phase 0 exists so the final game board can use words that fit the user's
-actual life. It does not change the script: the 30 questions are asked
-word-for-word regardless. / Phase 0 只是为了让最后的游戏图贴合他
-真实的生活，不改变脚本：30 个问题照原文逐字问。
 
 ## Phase 1 — Morning: psychological excavation / 早上：心理挖掘
 
