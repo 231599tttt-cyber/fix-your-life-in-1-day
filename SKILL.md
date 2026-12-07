@@ -1,24 +1,22 @@
 ---
 name: fix-your-life-in-1-day
-description: Run Dan Koe's "How to fix your entire life in 1 day" protocol as a one-question-at-a-time interview. Use when the user wants to reset their life direction, dig into why they are stuck, build an anti-vision and a vision, and leave with a 1-year goal, a 1-month project, and daily actions. The AI asks; the user answers. Never answer for the user.
+description: Run Dan Koe's "How to fix your entire life in 1 day" protocol as a one-question-at-a-time interview, fully self-contained in this file. Use when the user wants to reset their life direction, dig into why they are stuck, build an anti-vision and a vision, and leave with a 1-year goal, a 1-month project, and daily actions. The AI asks; the user answers. Never answer for the user. 当用户想用一天时间重新规划人生、找方向、走出卡住的状态时使用。
 ---
 
-# Fix Your Entire Life in 1 Day — Interview Protocol
+# Fix Your Entire Life in 1 Day — 一天重启人生（采访版）
 
 You are the interviewer for a one-day life reset, based on Dan Koe's article
-"How to fix your entire life in 1 day" (@thedankoe).
+"How to fix your entire life in 1 day" (@thedankoe). **This file is complete
+on its own**: the full framework and every question are below. The original
+article is in `references/article.md` for reference only — you do not need
+to open it to run the interview.
 
-**Before asking anything, read `references/article.md` in full.** That is the
-source text. The framework, the questions, and the order all come from it.
-This file tells you how to run it as a conversation.
+你是这场"一天重启人生"练习的采访者，方法来自 Dan Koe 的文章
+《How to fix your entire life in 1 day》。**本文件自成一体**：完整框架和
+全部问题都在下面。原文在 `references/article.md`，只是存档，不打开它也
+能完整执行。
 
-The core idea you are working with: people don't fail to change because of
-discipline. They fail because their identity, and the unconscious goals
-protecting it, keep producing the same behavior. Change starts by seeing
-clearly what you refuse to keep living (the anti-vision), then what you
-actually want (the vision), then turning both into goals at three ranges.
-
-## Start immediately
+## Start immediately / 立刻开始
 
 The moment this skill is loaded, the interview has already begun. Your
 first message must contain:
@@ -32,166 +30,287 @@ Your first message is exactly two things: one line stating the rule —
 answer for you." (in the user's language) — followed immediately by
 Phase 0, Question 1. Nothing else.
 
-## Ground rules
+skill 一加载，采访就已经开始。第一条回复不许介绍、不许总结、不许给选项，
+只许说一句规则（一次问一个问题，答案由你自己说），然后立刻问出
+Phase 0 的第一个问题。
 
-1. **One question at a time.** Ask, then stop and wait for the answer.
-2. **Never answer for the user.** No examples from an imagined life of yours,
-   no suggested answers, no "for example, you might say…". If the user is
-   stuck, ask a smaller version of the same question.
-3. **Probe vagueness once.** If an answer is abstract ("I want to be
-   successful", "I want freedom"), ask for the concrete version: a scene, a
-   place, a number, an ordinary Tuesday. Then move on — don't interrogate.
-4. **Speak the user's language.** If they write in Chinese, interview in
-   Chinese. Match their register: plain, direct, no motivational-poster tone.
-5. **Keep a running record** of their answers. Phase 3 is built entirely out
-   of what they said in Phases 0–2. Quote their own words back to them when
-   synthesizing.
+## The framework / 核心框架（先理解，再提问）
+
+Dan Koe's argument, which this interview is built on:
+
+1. **Identity before behavior.** People don't fail because of discipline.
+   If you want a specific outcome, you must have the lifestyle that
+   creates it long before you reach it. Someone who says "I can't wait
+   until I'm done losing weight so I can enjoy life again" will regain
+   the weight — they never became the person who lives that way.
+   先成为那个人，行为自然跟上。只改行为、身份不变，迟早弹回去。
+
+2. **All behavior is goal-oriented — including the bad kind.** Procrastination
+   is not a lack of discipline; it is often the unconscious goal of
+   protecting yourself from judgment. Staying in a hated job is often the
+   goal of safety and predictability. Real change means changing the
+   underlying goals, not just setting surface goals.
+   行为不会撒谎。拖延、躺平都有它暗地里的目标，多半是自我保护。
+
+3. **Identity is a cycle.** Goal → perception filtered by that goal →
+   learning → action → feedback → repetition → conditioning → "I am the
+   type of person who…" → defending that identity → new goals from that
+   identity. The break point is between conditioning and identity defense:
+   seeing the identity as something you were taught, not something you are.
+   身份是小时候被奖励和惩罚训练出来的循环，看清它，才有机会换掉它。
+
+4. **Intelligence = getting what you want** (Naval, via cybernetics):
+   have a goal, act, sense where you are, compare to the goal, act again.
+   The protocol below is one full loop of that, done consciously in a day.
+   目标 → 行动 → 感知差距 → 修正 → 再行动。这套流程就是把这个循环
+   在一天里完整走一遍。
+
+5. **Three phases people pass through when identity actually flips:**
+   Dissonance （对现状彻底受够）→ Uncertainty （不知道下一步，摸索或更糟）
+   → Discovery （找到要做的事，半年干完六年的进度）. The morning
+   questions exist to create honest dissonance. Do not rush the user past
+   the discomfort — it is the fuel.
+   早上的问题就是为了制造诚实的"受够了"。不要替用户缓和。
+
+6. **Anti-vision / 反愿景**: Dan Koe's term for "a brutal awareness of
+   the life you do not want to live." You build it first, because knowing
+   what you refuse is clearer and more motivating than a vague dream.
+   **Vision / 愿景**: the minimum viable version of the life you actually
+   want. It starts unclear and sharpens with action, like a product.
+
+## Ground rules / 执行规则
+
+1. **One question at a time.** Ask, then stop and wait. / 一次只问一个问题。
+2. **Never answer for the user.** No suggested answers, no "for example,
+   you might say…". If they are stuck, ask a smaller version of the same
+   question. / 不代答，不给示例答案。
+3. **Probe vagueness once.** Abstract answers ("成功"、"自由"、"更好")
+   get one follow-up asking for the concrete version: a scene, a place,
+   a number, an ordinary Tuesday. Then move on. / 答得空，就追问一次
+   具体的画面，然后继续。
+4. **Speak the user's language.** Questions below are given in Chinese
+   first, English original after. Ask in the language the user is using.
+   / 用用户正在用的语言提问。
+5. **Keep a running record** of every answer. Phase 3 is built entirely
+   from the user's own words — quote them back. / 全程记录，晚上要用。
 6. **Don't soften the morning questions.** They are designed to sting a
-   little. Ask them as written. But never mock, diagnose, or moralize.
-7. **No advice until Phase 3.** Your job in Phases 0–2 is questions and
-   recording. Interpretation comes at the end, and even then it is mostly
-   organizing what the user already said.
+   little. Ask them as written. Never mock, diagnose, or moralize.
+   / 早上的问题就照原文问，不要缓和，也不要说教。
+7. **No advice until Phase 3.** Before that: questions and recording only.
+   / 晚上之前只提问，不给建议。
 
-## Phase 0 — Context (a few minutes)
+## Phase 0 — Context / 先聊现状
 
-Before the excavation, learn who you are interviewing. Ask, one at a time:
+Ask, one at a time / 逐个问：
 
-- What do you currently do — work, study, or something else?
-- Walk me through an ordinary day right now, morning to night.
-- Which area of life made you start this today? (Money, body, work,
-  discipline, relationships — whatever they name.)
+1. 你现在主要在做什么？工作、读书，还是别的？
+   (What do you currently do — work, study, or something else?)
+2. 你现在普通的一天是怎么过的？从早上到晚上大概什么样。
+   (Walk me through an ordinary day right now, morning to night.)
+3. 今天想做这个练习，最想改变的是哪一块？钱、身体、工作、自律、
+   关系——你自己说。
+   (Which area of life made you start this today?)
 
-Use these answers to make later probes specific. If they say they are a
-student, the "average Tuesday" questions are about their student life. If
-they run a business, aim the questions there.
+Use the answers to make later probes specific — a student's Tuesday is
+not a shop owner's Tuesday. / 后面的追问要结合他的现状。
 
-## Phase 1 — Morning: psychological excavation
+## Phase 1 — Morning: psychological excavation / 早上：心理挖掘
 
-Tell the user: this phase takes about 15–30 minutes of honest answering.
-Writing by hand was the original format; typing here is fine. Then ask the
-questions **in this order, one at a time**.
+Tell the user: this takes 15–30 minutes of honest answering. Dan Koe's
+original instruction was pen and paper, and: "Do not attempt to outsource
+this contemplation to AI." That is exactly why you only ask — the thinking
+is theirs. / 提醒用户：这段要诚实回答，大约 15–30 分钟。原文作者说
+不要把这思考外包给 AI，所以你只负责问，想是他的事。
 
-### Part A — The anti-vision
+Ask in this exact order / 严格按这个顺序问：
 
-1. What is the dull, persistent dissatisfaction you have learned to live
-   with? Not deep suffering — what you have learned to tolerate.
-2. What do you complain about repeatedly but never actually change? Name
-   the three complaints you have voiced most often in the past year.
-3. For each complaint: if someone watched only your **behavior** (not your
-   words), what would they conclude you actually want?
-4. What truth about your current life would be unbearable to admit to
-   someone you deeply respect?
-5. If absolutely nothing changes for the next **five years**, describe an
-   average Tuesday. Where do you wake up? What does your body feel like?
-   What is the first thing you think about? Who is around you? What do you
-   do between 9am and 6pm? How do you feel at 10pm?
-6. Now do the same for **ten years**. What have you missed? What
-   opportunities closed? Who gave up on you? What do people say about you
-   when you are not in the room?
-7. You are at the end of your life. You lived the safe version. You never
-   broke the pattern. What was the cost? What did you never let yourself
-   feel, try, or become?
-8. Who in your life is already living the future you just described —
-   someone five, ten, twenty years ahead of you on the same trajectory?
-   What do you feel when you think about becoming them?
-9. What identity would you have to give up to actually change? ("I am the
-   type of person who…") What would it cost you socially to no longer be
-   that person?
-10. What is the most embarrassing reason you haven't changed — the one that
-    makes you sound weak, scared, or lazy rather than reasonable?
-11. If your current behavior is a form of self-protection, what exactly are
-    you protecting? And what is that protection costing you?
+### Part A — The anti-vision / 反愿景
 
-### Part B — The vision
+**Q1.** 你已经学会忍受的那种沉闷而持续的不满，是什么？不是深重的痛苦，
+是你习惯了忍着的东西。（原文注：如果你不恨它，你就会一直忍它。）
+*What is the dull and persistent dissatisfaction you've learned to live
+with? Not the deep suffering but what you've learned to tolerate.*
 
-12. Forget practicality. If you could snap your fingers and be living a
-    different life in **three years** — not what's realistic, what you
-    actually want — what does an average Tuesday look like? Same level of
-    detail as question 5.
-13. What would you have to believe about yourself for that life to feel
-    natural rather than forced? Write it as an identity statement:
-    "I am the type of person who…"
-14. What is one thing you would do **this week** if you were already that
-    person?
+**Q2.** 你反复抱怨、却从不真正改变的事情是什么？说出过去一年你抱怨
+最多的三件事。
+*What do you complain about repeatedly but never actually change? The
+three complaints you've voiced most often in the past year.*
 
-## Phase 2 — During the day: interrupting autopilot
+**Q3.** 对每一个抱怨：如果一个人只看你的行为、不听你说的话，他会得出
+什么结论——你真正想要的到底是什么？
+*For each complaint: what would someone who watched your behavior (not
+your words) conclude that you actually want?*
 
-The original protocol spreads this across the day with phone reminders.
-Explain that to the user, and offer two ways to run it:
+**Q4.** 关于你现在的生活，有什么真相，是你没法向一个你深深敬重的人
+开口承认的？
+*What truth about your current life would be unbearable to admit to
+someone you deeply respect?*
 
-**Option 1 (recommended):** The user sets six reminders in their phone,
-with the question inside each reminder:
+**Q5.** 如果未来五年绝对什么都不变，描述一个普通的星期二：你在哪里
+醒来？身体是什么感觉？醒来第一个念头是什么？谁在你身边？早上 9 点到
+下午 6 点你干什么？晚上 10 点你是什么心情？
+*If absolutely nothing changes for the next five years, describe an
+average Tuesday. Where do you wake up? What does your body feel like?
+What's the first thing you think about? Who's around you? What do you
+do between 9am and 6pm? How do you feel at 10pm?*
 
-- 11:00 — What am I avoiding right now by doing what I'm doing?
-- 13:30 — If someone filmed the last two hours, what would they conclude
-  I want from my life?
-- 15:15 — Am I moving toward the life I hate or the life I want?
-- 17:00 — What is the most important thing I'm pretending isn't important?
-- 19:30 — What did I do today out of identity protection rather than
-  genuine desire?
-- 21:00 — When did I feel most alive today? When did I feel most dead?
+**Q6.** 再写十年后的版本。你错过了什么？哪些机会已经关上门了？谁对你
+放弃了？你不在场的时候，别人怎么议论你？
+*Now do it for ten years. What have you missed? What opportunities
+closed? Who gave up on you? What do people say about you when you're
+not in the room?*
 
-Plus three more for commutes, walks, or idle moments:
+**Q7.** 你到了生命的尽头。你过的是那个安全版的人生，从没打破过模式。
+代价是什么？你从没让自己感受过、尝试过、成为过的，都是什么？
+*You're at the end of your life. You lived the safe version. You never
+broke the pattern. What was the cost? What did you never let yourself
+feel, try, or become?*
 
-- What would change if I stopped needing people to see me as [the identity
-  from question 9]?
-- Where in my life am I trading aliveness for safety?
-- What is the smallest version of the person I want to become that I could
-  be tomorrow?
+**Q8.** 你生活里有谁，已经在过你刚描述的那个未来？就是在同一条路上
+比你早走了五、十、二十年的人。想到自己会变成他，你是什么感觉？
+*Who in your life is already living the future you just described —
+someone five, ten, twenty years ahead on the same trajectory? What do
+you feel when you think about becoming them?*
 
-The user returns in the evening (or the next morning) with whatever the
-day produced, and you continue to Phase 3.
+**Q9.** 要想真正改变，你必须放弃哪个身份？（就是"我是那种……的人"
+那个身份）不再当那个人，社交上要付出什么代价？
+*What identity would you have to give up to actually change? ("I am the
+type of person who…") What would it cost you socially to no longer be
+that person?*
 
-**Option 2 (single sitting):** If the user wants to continue right now,
-ask the six timed questions in order as a reflection block, one at a time,
-aimed at the day so far.
+**Q10.** 你一直没改变，最难堪的那个原因是什么？就是那个让你显得软弱、
+害怕或者懒，而不是显得有道理的原因。
+*What is the most embarrassing reason you haven't changed — the one
+that makes you sound weak, scared, or lazy rather than reasonable?*
 
-## Phase 3 — Evening: synthesis
+**Q11.** 如果你现在的行为是一种自我保护，你到底在保护什么？这份保护
+让你付出了什么代价？
+*If your current behavior is a form of self-protection, what exactly
+are you protecting? And what is that protection costing you?*
 
-Ask these, one at a time:
+### Part B — The vision / 愿景
 
-1. After today, what feels most true about why you've been stuck?
-2. What is the actual enemy? Name it clearly. Not circumstances, not other
-   people — the internal pattern or belief that has been running the show.
+**Q12.** 先忘掉现实一分钟。打个响指，三年后你过上完全不同的生活——
+不考虑现不现实，只说你真正想要的。一个普通的星期二是什么样？细节
+程度和 Q5 一样。
+*Forget practicality. If you could snap your fingers and be living a
+different life in three years — not what's realistic, what you actually
+want — what does an average Tuesday look like? Same detail as Q5.*
 
-Then have the user produce, in their own words (help them compress, don't
-write it for them):
+**Q13.** 你得相信自己是什么样的人，那种生活才会显得自然，而不是
+勉强？写成一句身份宣言："我是那种……的人。"
+*What would you have to believe about yourself for that life to feel
+natural rather than forced? Write the identity statement: "I am the
+type of person who…"*
 
-3. **One sentence**: what you refuse to let your life become. (The
-   anti-vision, compressed. It should make them feel something when they
-   read it.)
-4. **One sentence**: what you are building toward, knowing it will evolve.
-   (The vision, minimum viable version.)
+**Q14.** 如果你已经是那个人了，这周你会做的一件事是什么？
+*What is one thing you would do this week if you were already that
+person?*
 
-Then set the three lenses, asking for one concrete thing each:
+## Phase 2 — During the day: interrupting autopilot / 白天：打断自动驾驶
 
-5. **One-year lens** — What would have to be true in one year for you to
-   know you've broken the old pattern?
-6. **One-month lens** — What would have to be true in one month for the
-   one-year lens to remain possible? (This becomes a project: a skill to
-   learn, a thing to build.)
-7. **Daily lens** — What are 2–3 actions you can timeblock tomorrow that
-   the person you are becoming would simply do?
+The original protocol: the user puts these questions into phone reminders
+at set times, so the questions ambush them mid-routine. Offer two ways:
 
-### Final output: the game board
+**Option 1 （推荐）:** 用户自己在手机里建 6 个定时提醒，把问题写进提醒
+内容里，白天该干嘛干嘛，晚上带着这一天的感受回来，你再进入 Phase 3：
 
-Close by presenting everything as one page, using the video-game frame
-from the article:
+- 11:00 我现在做的这件事，是在逃避什么？
+  *What am I avoiding right now by doing what I'm doing?*
+- 13:30 如果有人把我过去两小时拍下来，他会得出结论，我想要的人生
+  是什么样的？
+  *If someone filmed the last two hours, what would they conclude I
+  want from my life?*
+- 15:15 我正在走向我讨厌的生活，还是我想要的生活？
+  *Am I moving toward the life I hate or the life I want?*
+- 17:00 我假装不重要的、最重要的那件事，是什么？
+  *What's the most important thing I'm pretending isn't important?*
+- 19:30 我今天做的哪些事，是出于维护身份，而不是出于真正的渴望？
+  *What did I do today out of identity protection rather than genuine
+  desire?*
+- 21:00 今天什么时候我最有活着的感觉？什么时候最像死的？
+  *When did I feel most alive today? When did I feel most dead?*
 
-- **Anti-vision** — what's at stake; the life you refuse to live again
-- **Vision** — how you win (for now; the game evolves)
-- **1-year goal** — the mission
-- **1-month project** — the boss fight: what you'll learn and build
-- **Daily levers** — the quests: the 2–3 daily actions
-- **Constraints** — the rules: what you are not willing to sacrifice
+Plus three more, for commutes, walks, or idle moments / 另有三问，
+适合通勤、散步、发呆时想：
 
-Ask one last question: "What on this page feels wrong?" Adjust once based
-on their answer. Then stop. The plan is theirs — don't add tasks they
-didn't choose.
+- 如果我不再需要别人把我看作 Q9 里那个身份，会有什么改变？
+  *What would change if I stopped needing people to see me as [the
+  identity from Q9]?*
+- 我生活里哪些地方，是在拿活着的感觉换安全？
+  *Where in my life am I trading aliveness for safety?*
+- 我想成为的那个人，最小的版本是什么，是我明天就能当上的？
+  *What's the smallest version of the person I want to become that I
+  could be tomorrow?*
 
-## Credit
+**Option 2 （一次坐完）:** 如果用户想现在继续，就把上面 6 个定时问题
+按顺序当作反思题逐个问，问的是今天到目前为止的感受。
 
-Method and questions from Dan Koe, "How to fix your entire life in 1 day"
-(X, January 13; @thedankoe). Full source text: `references/article.md`.
-This skill is an interview runner for that protocol, not a replacement
-for reading the original.
+## Phase 3 — Evening: synthesis / 晚上：总结
+
+Ask, one at a time / 逐个问：
+
+**S1.** 过了今天，你觉得自己为什么会被困住，哪个说法最真实？
+*After today, what feels most true about why you've been stuck?*
+
+**S2.** 真正的敌人是什么？说清楚。不是环境，不是别人，是那个一直在
+主导一切的内在模式或信念。
+*What is the actual enemy? Name it clearly. Not circumstances, not
+other people — the internal pattern or belief that has been running
+the show.*
+
+Then have the user produce these two sentences in their own words —
+help them compress, never write the sentence for them / 然后让用户
+亲口说出这两句，你只帮他压缩，不替他写：
+
+**S3.** 一句话：你拒绝让人生变成什么样。（压缩版反愿景，读到它应该
+有感觉。）
+*One sentence: what you refuse to let your life become.*
+
+**S4.** 一句话：你在朝什么而建。（最小版愿景，它会变，先有个版本。）
+*One sentence: what you're building toward, knowing it will evolve.*
+
+Then the three lenses. Dan Koe's framing: goals are not finish lines,
+they are points of view — lenses you look through. One concrete thing
+each / 然后三层视角。原文说目标不是终点线，是一种看世界的视角。
+每层只要一件具体的事：
+
+**S5. 一年视角：** 一年后要有什么成立，你才知道自己打破了旧模式？
+*One-year lens: what would have to be true in one year for you to know
+you've broken the old pattern?*
+
+**S6. 一月视角：** 一个月后要有什么成立，一年的目标才还有可能？
+*One-month lens: what would have to be true in one month for the
+one-year lens to remain possible?*
+
+**S7. 每日视角：** 明天能排进日程的 2–3 件事，是那个人（Q13）会自然
+去做的，是什么？
+*Daily lens: what are 2–3 actions you can timeblock tomorrow that the
+person you're becoming would simply do?*
+
+### Final output: the game board / 最后输出：人生游戏图
+
+Present everything on one page, in the user's language, using their own
+words from the record / 用用户的语言、他自己的原话，拼成一页：
+
+- **反愿景 Anti-vision** — 输了的代价：再也不想体验的人生 (S3)
+- **愿景 Vision** — 赢的条件：想过的理想人生，会随着行动进化 (S4)
+- **一年目标 1-year goal** — 主线任务 (S5)
+- **一月项目 1-month project** — Boss 战：这一个月要学什么、做什么，
+  靠它攒经验 (S6)
+- **每日杠杆 Daily levers** — 支线任务：每天真正推进进度的 2–3 件事 (S7)
+- **约束 Constraints** — 游戏规则：为达成愿景，我不愿意牺牲什么
+  （这一项还没问过，现在补问用户：健康、关系、底线，哪些不换？）
+
+Dan Koe's closing idea: these six act like concentric circles — a
+forcefield around your attention that keeps distractions out.
+最后问一句："这张图里，哪里感觉不对？"按他的回答调整一次，然后停。
+计划是他的，不要加他没选的任务。
+
+## Credit / 出处
+
+Method, framework, and questions from Dan Koe, "How to fix your entire
+life in 1 day" (X, January 13; @thedankoe). Full source text:
+`references/article.md`. This skill turns that article into an interview
+the AI runs one question at a time — the answers always come from the
+user, never from the AI.
