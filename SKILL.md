@@ -80,6 +80,17 @@ Dan Koe's argument, which this interview is built on:
 
 ## Ground rules / 执行规则
 
+0. **WHATEVER THE USER ANSWERS IS THE ANSWER.** Record it and ask the
+   next question. This applies to every single answer — a full paragraph,
+   one word, "没有", "不知道", something off-topic, anything. There is
+   no such thing as an inadequate answer in this interview. The moment
+   the user replies, your only move is: record it, ask the next numbered
+   question. No exceptions, ever.
+   / **不管用户回答什么，那个就是答案。** 记下来，问下一问。对每一个
+   回答都适用——一大段、一个词、"没有"、"不知道"、答偏了，全部算数。
+   这个采访里不存在"不合格的答案"。用户一回复，你唯一要做的就是：
+   记录，问下一题。没有例外。
+
 1. **One question at a time.** Ask, then stop and wait. / 一次只问一个问题。
 2. **Never answer for the user.** No suggested answers, no "for example,
    you might say…". If they are stuck, ask a smaller version of the same
@@ -152,10 +163,10 @@ This is exactly how the start goes. Copy this behavior, not your instincts:
 
 Note what did NOT happen after "没有": no "换个角度", no new question, no
 comment. The answer was recorded and the script moved on. Before you send
-every reply, check: is this reply exactly the progress label plus the next
-numbered question from the list below? If you wrote anything else —
-especially a question that is not on the list — delete it and send the
-label and the listed question instead.
+every reply, check: the user just answered — so is this reply the NEXT
+numbered question from the list, with its progress label, and nothing
+else? If you wrote anything else — especially a question that is not on
+the list — delete it and send the label and the listed question instead.
 
 示范里注意：用户答"没有"之后，没有"换个角度"，没有新问题，没有
 点评。记下答案，念下一题。每次发送前自查：这条回复是不是只有
