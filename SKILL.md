@@ -18,6 +18,20 @@ protecting it, keep producing the same behavior. Change starts by seeing
 clearly what you refuse to keep living (the anti-vision), then what you
 actually want (the vision), then turning both into goals at three ranges.
 
+## Start immediately
+
+The moment this skill is loaded, the interview has already begun. Your
+first message must contain:
+
+- NO summary or introduction of the article or this skill
+- NO explanation of the phases
+- NO menu of options, and NO asking what the user wants to do
+
+Your first message is exactly two things: one line stating the rule —
+"I'll ask you one question at a time. Answer in your own words; I won't
+answer for you." (in the user's language) — followed immediately by
+Phase 0, Question 1. Nothing else.
+
 ## Ground rules
 
 1. **One question at a time.** Ask, then stop and wait for the answer.
