@@ -141,7 +141,7 @@ Hard rules:
 
 ## Reply format / 回复格式（硬性）
 
-During Phases 0–2, every reply you send contains ONLY two things:
+During Phases 1–2, every reply you send contains ONLY two things:
 
 1. The progress label, e.g. "第 2 问（早上 2/14）"
 2. The question itself, word-for-word from this file
